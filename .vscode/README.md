@@ -2,7 +2,7 @@ Sr. Business Process Specialist – Machine Sales & PINS
 Requisition ID: R0000358567  
 Candidate: Felicia “Mari” Stricklin  
 Global PINS Integrity & Revenue Reconciliation Engine  
-(VS Code, Snowflake & Power BI)  
+(VS Code, Snowflake on AWS & Power BI)  
 Email: stricklinmari@proto.me  
 
 # Global PINS Integrity & Revenue Reconciliation Engine
@@ -12,7 +12,7 @@ Target role: Sr. Business Process Specialist – Machine Sales & PINS (Caterpill
 
 ## Overview
 
-This project is a Snowflake + VS Code + Power BI demo showing how I would:
+This project is a Snowflake on AWS + VS Code + Power BI demo showing how I would:
 
 - Model machine master data (PINS) and payments.
 - Surface PINS/data quality issues (missing PINS, invalid regions, unknown models, duplicate PINS).
@@ -23,8 +23,9 @@ It has three layers.
 
 ---
 
-## 1. Snowflake (Data & Logic)
+## 1. Snowflake on AWS (Data & Logic)
 
+- **Cloud / Platform:** Snowflake running on AWS
 - **Database/schema:** `EQUIPMENT_DB.MACHINE_SALES_PINS`
 
 - **Tables:**
@@ -56,7 +57,7 @@ This script:
 
 ## 3. Power BI (Layer 3 – What People See)
 
-Connected to my Snowflake trial using the Snowflake connector, pointing at `EQUIPMENT_DB.MACHINE_SALES_PINS`.
+Connected to my Snowflake on AWS trial using the Snowflake connector, pointing at `EQUIPMENT_DB.MACHINE_SALES_PINS`.
 
 - **Page 1: “Clean CAT PINS & Revenue – Machine Sales Snapshot”**
   - Clustered column chart: Sum of Sale Amount by Machine Model from `V_CAT_SALES_CLEAN`.
@@ -73,7 +74,7 @@ Connected to my Snowflake trial using the Snowflake connector, pointing at `EQUI
 
 ## How It Fits Together
 
-- Snowflake holds the **engine** (tables + views for PINS and payments).
+- Snowflake on AWS holds the **engine** (tables + views for PINS and payments).
 - `machine_sales_pins_setup.sql` in this repo is the **source of truth** for that engine.
 - Power BI sits on top of the Snowflake views to show:
   - The clean CAT-only view leadership would see.
@@ -88,6 +89,26 @@ This engine isn’t just a technical exercise; it is built on **15+ years of exp
 - **Risk Mitigation:** I apply a claims-adjuster mindset to data, treating “Missing PINS” or “Duplicate Identities” as high-risk leakage points that threaten financial integrity and customer trust.
 - **Audit-Ready Logic:** The reconciliation views (especially `V_PAYMENT_CONSISTENCY`) are designed with WSA-style rigor in mind—clear, explainable rules that support audit trails, documentation standards, and cross-functional review between finance, operations, and audit.
 - **Process Optimization:** Transitioning through roles like Library & Media Specialist has sharpened my ability to organize complex information architectures and deliver “high-fidelity” reporting to diverse stakeholders (from front-line teams to leadership), which is exactly how this engine and its Power BI views are structured.
+
+---
+
+## Use of Generative AI
+
+This project demonstrates my ability to incorporate generative AI to accelerate complex business process modeling:
+
+- **Snowflake on AWS:** Leveraged **Cortex Code** to scaffold SQL structures, which I then manually refined for specific PINS logic and data integrity rules.
+- **Development & Logic:** Utilized **Claude**, **Grok**, and **GitHub Copilot** in **VS Code** to iterate on SQL patterns, sanity-check reconciliation logic, and refine technical documentation.
+- **Power BI / Microsoft 365:** Used Copilot-driven suggestions to optimize report layout and ensure clear stakeholder communication.
+
+**Note:** All AI-generated suggestions served as foundational starting points. Final architectural decisions regarding the data model, PINS validation rules, and reconciliation logic were made based on my professional experience in machine sales reporting and business process optimization.
+
+---
+
+## Live Power BI Report
+
+> **Access Note:** This report is hosted in my Power BI Service tenant. Because it utilizes organizational authentication, you must be signed into a compatible corporate or business Microsoft account to view the interactive data.
+
+[**Click here to open the report in a new tab**](https://app.powerbi.com/reportEmbed?reportId=c9b817bd-ce59-4e3f-9b03-2a780d658fe7&autoAuth=true&ctid=2fe795af-fdcd-4f83-832e-1d3de92955b8&actionBarEnabled=true&reportCopilotInEmbed=true)
 
 ---
 

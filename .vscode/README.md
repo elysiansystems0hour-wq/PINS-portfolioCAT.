@@ -81,6 +81,16 @@ Connected to my Snowflake trial using the Snowflake connector, pointing at `EQUI
 
 ---
 
+## Business Context & Domain Expertise
+
+This engine isn’t just a technical exercise; it is built on **15+ years of experience** in high-volume, high-stakes asset and risk environments. My background as a multi-line claims adjuster, property SME, and senior risk/IT applications analyst directly informs the logic used in this project:
+
+- **Risk Mitigation:** I apply a claims-adjuster mindset to data, treating “Missing PINS” or “Duplicate Identities” as high-risk leakage points that threaten financial integrity and customer trust.
+- **Audit-Ready Logic:** The reconciliation views (especially `V_PAYMENT_CONSISTENCY`) are designed with WSA-style rigor in mind—clear, explainable rules that support audit trails, documentation standards, and cross-functional review between finance, operations, and audit.
+- **Process Optimization:** Transitioning through roles like Library & Media Specialist has sharpened my ability to organize complex information architectures and deliver “high-fidelity” reporting to diverse stakeholders (from front-line teams to leadership), which is exactly how this engine and its Power BI views are structured.
+
+---
+
 ## Use of Generative AI
 
 This project demonstrates my ability to incorporate generative AI to accelerate complex business process modeling:

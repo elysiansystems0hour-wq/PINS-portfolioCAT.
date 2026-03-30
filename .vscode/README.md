@@ -81,9 +81,20 @@ Connected to my Snowflake trial using the Snowflake connector, pointing at `EQUI
 
 ---
 
+## Use of Generative AI
+
+This project demonstrates my ability to incorporate generative AI to accelerate complex business process modeling:
+
+- **Snowflake:** Leveraged **Cortex Code** to scaffold SQL structures, which I then manually refined for specific PINS logic and data integrity rules.
+- **Development & Logic:** Utilized **Claude**, **Grok**, and **GitHub Copilot** in **VS Code** to iterate on SQL patterns, sanity-check reconciliation logic, and refine technical documentation.
+- **Power BI / Microsoft 365:** Used Copilot-driven suggestions to optimize report layout and ensure clear stakeholder communication.
+
+**Note:** All AI-generated suggestions served as foundational starting points. Final architectural decisions regarding the data model, PINS validation rules, and reconciliation logic were made based on my professional experience in machine sales reporting and business process optimization.
+
+---
+
 ## Live Power BI Report
 
-> Access note: This report is hosted in my Power BI Service tenant. Because it uses organizational authentication, you’ll need a compatible corporate or business Microsoft account and access to my workspace to view the interactive data.
+> **Access Note:** This report is hosted in my Power BI Service tenant. Because it utilizes organizational authentication, you must be signed into a compatible corporate or business Microsoft account to view the interactive data.
 
-If you have access, you can open the report here:  
-[Asset Reconciliation Master – Power BI Report](https://app.powerbi.com/reportEmbed?reportId=c9b817bd-ce59-4e3f-9b03-2a780d658fe7&autoAuth=true&ctid=2fe795af-fdcd-4f83-832e-1d3de92955b8&actionBarEnabled=true&reportCopilotInEmbed=true)
+[**Click here to open the report in a new tab**](https://app.powerbi.com/reportEmbed?reportId=c9b817bd-ce59-4e3f-9b03-2a780d658fe7&autoAuth=true&ctid=2fe795af-fdcd-4f83-832e-1d3de92955b8&actionBarEnabled=true&reportCopilotInEmbed=true)

@@ -1,0 +1,23 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "/Users/feliciastricklin/.snowflake/PINS-portfolioCAT/"
+    ],
+    "workbench.colorCustomizations": {
+        "editor.background": "#FFF9FB",
+        "sideBar.background": "#FFEBF0",
+        "statusBar.background": "#FFD1DC",
+        "titleBar.activeBackground": "#FFD1DC"
+    },
+    "sqltools.connections": [
+        {
+            "name": "Snowflake",
+            "driver": "Snowflake",
+            "account": "your_account",
+            "username": "your_username",
+            "password": "your_password",
+            "warehouse": "your_warehouse",
+            "database": "your_database",
+            "schema": "your_schema"
+        }
+    ]
+}

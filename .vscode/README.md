@@ -54,4 +54,4 @@ It has three layers:
 - Power BI sits on top of the Snowflake views to show:
   - The clean CAT-only view leadership would see.
   - The PINS/data issues and duplicate PINS that must be fixed to trust the numbers.
-
+<iframe title="Asset_Reconciliation_Master" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=c9b817bd-ce59-4e3f-9b03-2a780d658fe7&autoAuth=true&ctid=2fe795af-fdcd-4f83-832e-1d3de92955b8&actionBarEnabled=true&reportCopilotInEmbed=true" frameborder="0" allowFullScreen="true"></iframe>

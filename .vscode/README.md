@@ -1,3 +1,10 @@
+Sr. Business Process Specialist – Machine Sales & PINS  
+Requisition ID: R0000358567  
+Candidate: Felicia “Mari” Stricklin  
+Global PINS Integrity & Revenue Reconciliation Engine  
+(VS Code, Snowflake & Power BI)  
+Email: stricklinmari@proto.me  
+
 # Global PINS Integrity & Revenue Reconciliation Engine
 
 Author: Felicia “Mari” Stricklin  
@@ -5,23 +12,25 @@ Target role: Sr. Business Process Specialist – Machine Sales & PINS (Caterpill
 
 ## Overview
 
-This project is a small Snowflake + VS Code + Power BI demo showing how I would:
+This project is a Snowflake + VS Code + Power BI demo showing how I would:
 
 - Model machine master data (PINS) and payments.
 - Surface PINS/data quality issues (missing PINS, invalid regions, unknown models, duplicate PINS).
 - Reconcile machine PINS to payment streams.
 - Provide clean CAT-only views for reporting.
 
-It has three layers:
+It has three layers.
 
 ---
 
 ## 1. Snowflake (Data & Logic)
 
 - **Database/schema:** `EQUIPMENT_DB.MACHINE_SALES_PINS`
+
 - **Tables:**
   - `MACHINES` – mock fleet & PINS data with intentional issues.
   - `PAYMENTS` – mock payment data keyed by `PINS_RAW`.
+
 - **Views:**
   - `V_MACHINES_STD` – normalized regions, CAT vs NON_CAT.
   - `V_CAT_SALES_CLEAN` – clean CAT-only sales (no missing PINS, no `MARS`, no `UNKNOWN` model, no competitor).
@@ -35,11 +44,13 @@ It has three layers:
 ## 2. VS Code / SQL (Blueprint)
 
 - **File:** `machine_sales_pins_setup.sql`
-- This script:
-  - Creates `EQUIPMENT_DB.MACHINE_SALES_PINS`.
-  - Loads the `MACHINES` and `PAYMENTS` sample data.
-  - Creates all of the views listed above.
-  - Includes a final audit query that joins machines and payments by PINS for WSA-style checks.
+
+This script:
+
+- Creates `EQUIPMENT_DB.MACHINE_SALES_PINS`.
+- Loads the `MACHINES` and `PAYMENTS` sample data.
+- Creates all of the views listed above.
+- Includes a final audit query that joins machines and payments by PINS for WSA-style checks.
 
 ---
 
@@ -56,7 +67,7 @@ Connected to my Snowflake trial using the Snowflake connector, pointing at `EQUI
     (`MISSING_PIN`, `INVALID_REGION`, `UNKNOWN_MODEL`).
   - Bar chart: Sum of `DUP_COUNT` by PINS/MODEL/REGION from `V_DUPLICATE_PINS`
     (for example, `CAT320X101` with `DUP_COUNT = 4`).
-  - Highlights grief: broken PINS and identity issues that need resolution.
+  - Highlights “grief”: broken PINS and identity issues that need resolution.
 
 ---
 
@@ -70,15 +81,9 @@ Connected to my Snowflake trial using the Snowflake connector, pointing at `EQUI
 
 ---
 
-## Live Power BI Report (if you have access)
+## Live Power BI Report
 
-> Note: This report is hosted in my Power BI Service tenant. You’ll need a compatible Power BI account and access to this workspace to see live data.
+> Access note: This report is hosted in my Power BI Service tenant. Because it uses organizational authentication, you’ll need a compatible corporate or business Microsoft account and access to my workspace to view the interactive data.
 
-<iframe
-  title="Asset_Reconciliation_Master"
-  width="1140"
-  height="541.25"
-  src="https://app.powerbi.com/reportEmbed?reportId=c9b817bd-ce59-4e3f-9b03-2a780d658fe7&autoAuth=true&ctid=2fe795af-fdcd-4f83-832e-1d3de92955b8&actionBarEnabled=true&reportCopilotInEmbed=true"
-  frameborder="0"
-  allowFullScreen="true">
-</iframe>
+If you have access, you can open the report here:  
+[Asset Reconciliation Master – Power BI Report](https://app.powerbi.com/reportEmbed?reportId=c9b817bd-ce59-4e3f-9b03-2a780d658fe7&autoAuth=true&ctid=2fe795af-fdcd-4f83-832e-1d3de92955b8&actionBarEnabled=true&reportCopilotInEmbed=true)
